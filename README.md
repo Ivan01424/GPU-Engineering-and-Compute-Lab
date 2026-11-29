@@ -24,8 +24,8 @@ Ubuntu Linux | NVIDIA CUDA | PCIe | GPU Burn | Proxmox VE | Electronics Engineer
 
 ## Documentation
 
-- [Final Engineering Case Study](documentation/Final_GPU_Engineering_Case_Study.docx)
-- [Technical Deployment Runbook](documentation/GPU_Integration_Runbook.docx)
+- [Final Engineering Case Study].[(documentation/Final_GPU_Engineering_Case_Study.docx)](https://github.com/Ivan01424/GPU-Engineering-and-Compute-Lab/blob/main/Final_GPU_Engineering_Case_Study.md)
+- [Technical Deployment Runbook].[GPU_Integration_Runbook.md](https://github.com/Ivan01424/GPU-Engineering-and-Compute-Lab/blob/main/GPU_Integration_Runbook.md)
 
 ## Project Status
 
